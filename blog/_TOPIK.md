@@ -14,7 +14,7 @@ Kerjakan dari atas. Angka = rata-rata pencarian per bulan. Kata kunci target waj
 - [x] AJB tanah: apa itu, siapa yang membuat, dan kapan diperlukan — target "ajb tanah" (1.900) — 2026-11-27 ajb-tanah
 - [x] Biaya bangun rumah per meter persegi: cara memperkirakan untuk rumah di Sukabumi — target "biaya bangun rumah" (880) — 2026-11-28 biaya-bangun-rumah
 - [x] Tanah SHM: arti, kelebihan, dan cara memastikannya — target "tanah shm" (390) — 2026-11-29 tanah-shm
-- [ ] Kavling siap bangun: apa saja yang harus sudah ada — target "kavling siap bangun" (260)
+- [x] Kavling siap bangun: apa saja yang harus sudah ada — target "kavling siap bangun" (260) — 2026-11-30 kavling-siap-bangun
 - [x] Tinggal di Kota Sukabumi, kerja di Jakarta/Bogor: akses Tol Bocimi, kereta, dan waktu tempuh — target "tol bocimi" (6.600, sasar pembeli luar kota; tautkan daftar kawasan) — 2026-11-25 tinggal-di-sukabumi-kerja-di-jakarta-bogor (permintaan Pak Irpan)
 - [ ] Perumahan di Cibeureum, Kota Sukabumi: gambaran wilayah dan fasilitas — target "perumahan cibeureum sukabumi" (140; tautkan Pesona Limusnunggal & Jembatan Merah Indah)
 - [ ] Perumahan di Baros, Kota Sukabumi: gambaran wilayah dan fasilitas — target "perumahan baros sukabumi" (90; tautkan Garuda, Bukit Baros, Baros Pentas)
