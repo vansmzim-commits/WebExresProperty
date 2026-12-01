@@ -49,7 +49,7 @@ def page(title,desc,body,canon,depth='../'):
 <nav><a href="{depth}#proyek">Proyek</a><a href="{depth}kawasan/">Kawasan</a><a href="{depth}#legalitas">Legalitas</a><a href="{depth}blog/">Blog</a><a href="{depth}#faq">FAQ</a></nav>
 <a class="btn" href="{depth}#survei">Jadwalkan Survei</a></div></header>
 {body}
-<footer><div class="wrap">© 2026 PT Exres Jati Manggung · Jl. Baros, Kp. Baru, Kel. Baros, Kec. Baros, Kota Sukabumi · Telp 0858-6437-6785 · <a href="{depth}">Beranda</a> · <a href="{depth}blog/">Blog</a><br><span style="font-size:12px">Artikel ini informasi umum, bukan nasihat hukum. Untuk kasus tertentu, konsultasikan dengan notaris/PPAT atau Kantor Pertanahan.</span></div></footer>
+<footer><div class="wrap">© 2026 PT Exres Jati Manggung · Jl. Baros, Kp. Baru, Kel. Baros, Kec. Baros, Kota Sukabumi · Telp 0858-6437-6785 · <a href="{depth}">Beranda</a> · <a href="{depth}kapling-sukabumi/">Kapling Sukabumi</a> · <a href="{depth}blog/">Blog</a><br><span style="font-size:12px">Artikel ini informasi umum, bukan nasihat hukum. Untuk kasus tertentu, konsultasikan dengan notaris/PPAT atau Kantor Pertanahan.</span></div></footer>
 </body></html>'''
 def cta():
     return f'<div class="cta"><p>Ingin melihat langsung dokumen dan kavlingnya? Kami temani survei ke lokasi di Kota Sukabumi.</p><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn cu" href="../../#survei">Jadwalkan survei</a><a class="btn" style="border:2px solid #fff" href="{WA}" target="_blank" rel="noopener">Tanya via WhatsApp</a></div></div>'
@@ -72,7 +72,7 @@ def main():
     idx=f'<div class="hero"><div class="wrap"><span class="tag">BLOG · EDUKASI PEMBELI</span><h1>Beli tanah dengan tenang.</h1><p>Panduan singkat seputar legalitas, jenis sertifikat, membangun rumah, dan kawasan Sukabumi, supaya Anda yakin sebelum memutuskan.</p></div></div><div class="wrap"><div class="grid">{cards}</div></div>'
     open(os.path.join(ROOT,'blog','index.html'),'w').write(page('Blog & edukasi pembeli kavling','Panduan legalitas kavling, sertifikat tanah, membangun rumah, dan info kawasan dari PT Exres Jati Manggung, Kota Sukabumi.',idx,'blog/'))
     last=posts[0]['date'] if posts else '2026-11-24'
-    urls=[('',last),('blog/',last)]+[(f'blog/{p["slug"]}/',p['date']) for p in posts]
+    urls=[('',last),('kapling-sukabumi/',last),('blog/',last)]+[(f'blog/{p["slug"]}/',p['date']) for p in posts]
     kdir=os.path.join(ROOT,'kawasan')
     if os.path.isdir(kdir):
         urls+=[('kawasan/'+('' if f=='index.html' else f),last) for f in sorted(os.listdir(kdir)) if f.endswith('.html') and 'http-equiv="refresh"' not in open(os.path.join(kdir,f)).read()]

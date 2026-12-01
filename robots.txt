@@ -1,3 +1,11 @@
 User-agent: *
 Allow: /
+
+# Mesin pencari & pencarian AI: diizinkan (ChatGPT search memakai OAI-SearchBot + indeks Bing)
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
 Sitemap: https://exresproperty.pilarmas.online/sitemap.xml

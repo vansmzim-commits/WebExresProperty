@@ -122,7 +122,7 @@ ${EXTRA_CSS}</style>
 <nav><a href="${depth}#proyek">Proyek</a><a href="${depth}kawasan/">Kawasan</a><a href="${depth}#legalitas">Legalitas</a><a href="${depth}blog/">Blog</a></nav>
 <a class="btn" href="${depth}#survei">Jadwalkan Survei</a></div></header>
 ${body}
-<footer><div class="wrap">© 2026 PT Exres Jati Manggung · Jl. Baros, Kp. Baru, Kel. Baros, Kec. Baros, Kota Sukabumi · Telp 0858-6437-6785 · <a href="${depth}">Beranda</a> · <a href="${depth}kawasan/">Kawasan</a> · <a href="${depth}blog/">Blog</a><br><span style="font-size:12px">${FOOT_NOTE}</span></div></footer>
+<footer><div class="wrap">© 2026 PT Exres Jati Manggung · Jl. Baros, Kp. Baru, Kel. Baros, Kec. Baros, Kota Sukabumi · Telp 0858-6437-6785 · <a href="${depth}">Beranda</a> · <a href="${depth}kawasan/">Kawasan</a> · <a href="${depth}kapling-sukabumi/">Kapling Sukabumi</a> · <a href="${depth}blog/">Blog</a><br><span style="font-size:12px">${FOOT_NOTE}</span></div></footer>
 </body></html>
 `;
 }
