@@ -6,10 +6,10 @@
 // diarahkan ke WhatsApp, sama seperti beranda. Ubah data di KAWASAN, lalu jalankan ulang.
 // Gaya (CSS) dan logo diambil dari scripts/build_blog.py supaya selalu sama dengan blog.
 
-const SITE = 'https://exresproperty.pilarmas.online';
+const SITE = 'https://exresproperty.com';
 const WA_NO = '6285864376785';
 
-// Sumber: beranda exresproperty.pilarmas.online, dicek 24 Nov 2026.
+// Sumber: beranda exresproperty.com, dicek 24 Nov 2026.
 // Luas = perkiraan dari batas sketsa tim di citra satelit (±10%). Jarak = garis lurus dari kantor
 // (kantor sejak Nov 2026: Jl. Baros, Kp. Baru, Kel. Baros · -6.958467, 106.937657).
 const KAWASAN = [

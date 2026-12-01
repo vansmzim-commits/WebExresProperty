@@ -8,4 +8,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://exresproperty.pilarmas.online/sitemap.xml
+Sitemap: https://exresproperty.com/sitemap.xml

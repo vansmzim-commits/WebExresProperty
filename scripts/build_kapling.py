@@ -5,7 +5,7 @@ Jalankan: python3 scripts/build_kapling.py
 """
 import json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = 'https://exresproperty.pilarmas.online'
+SITE = 'https://exresproperty.com'
 URL = SITE + '/kapling-sukabumi/'
 WA = 'https://wa.me/6285864376785?text=Halo%20Exres%20Property%2C%20saya%20ingin%20tanya%20kapling%20di%20Kota%20Sukabumi%20yang%20masih%20tersedia%20beserta%20harganya.'
 

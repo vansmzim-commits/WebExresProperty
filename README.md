@@ -2,7 +2,7 @@
 
 Landing page PT Exres Jati Manggung (Kota Sukabumi).
 
-Repo ini dipakai untuk **mengedit isi/data** website. Website tayang di **VPS** (`exresproperty.pilarmas.online`, server 202.134.242.165), bukan di GitHub Pages. Setelah perubahan selesai, file di repo ini dipasang ke VPS.
+Repo ini dipakai untuk **mengedit isi/data** website. Website tayang di **VPS** (`exresproperty.com`, server 202.134.242.165), bukan di GitHub Pages. Setelah perubahan selesai, file di repo ini dipasang ke VPS.
 
 ## Isi
 - `index.html` — halaman utama (HTML + CSS + JS, tanpa build).
@@ -19,7 +19,7 @@ Contoh server block Nginx:
 ```nginx
 server {
     listen 80;
-    server_name exresproperty.pilarmas.online;
+    server_name exresproperty.com;
     root /var/www/exresproperty;
     index index.html;
     location / { try_files $uri $uri/ =404; }
@@ -27,7 +27,7 @@ server {
 }
 ```
 Lalu `sudo nginx -t && sudo systemctl reload nginx` dan pasang HTTPS:
-`sudo certbot --nginx -d exresproperty.pilarmas.online`.
+`sudo certbot --nginx -d exresproperty.com`.
 
 ## Data yang masih perlu dikonfirmasi
 - Nomor WhatsApp (sementara memakai 0858-6437-6785).

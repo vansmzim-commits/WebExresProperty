@@ -6,7 +6,7 @@ Menghasilkan: blog/index.html, blog/<slug>/index.html, sitemap.xml (ikut memuat 
 """
 import json, glob, os, html
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE='https://exresproperty.pilarmas.online'
+SITE='https://exresproperty.com'
 WA='https://wa.me/6285864376785?text=Halo%20Exres%20Property%2C%20saya%20baca%20artikel%20di%20website%20dan%20ingin%20bertanya%20soal%20kavling.'
 BULAN=['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember']
 def tgl(d):
@@ -42,7 +42,7 @@ document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&
 def page(title,desc,body,canon,depth='../'):
     return f'''<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} · EXRES PROPERTY</title><meta name="description" content="{html.escape(desc)}">
-<link rel="canonical" href="https://exresproperty.pilarmas.online/{canon}"><meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:type" content="article">
+<link rel="canonical" href="https://exresproperty.com/{canon}"><meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:type" content="article">
 <link rel="icon" href="{depth}assets/img/favicon-64.png" type="image/png"><link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png"><meta name="theme-color" content="#0B5D3B">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>{CSS}</style>{GTAG}</head><body>
 <header><div class="wrap top"><a class="brand" href="{depth}">{LOGO}</a>
