@@ -60,6 +60,7 @@ ld = {"@context": "https://schema.org", "@graph": [
      "about": {"@id": SITE + "/#perusahaan"}, "isPartOf": {"@id": SITE + "/#situs"}},
     {"@type": "RealEstateAgent", "@id": SITE + "/#perusahaan", "name": "PT Exres Jati Manggung (EXRES PROPERTY)",
      "url": SITE + "/", "telephone": "+62-858-6437-6785",
+     "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "16:00"}],
      "address": {"@type": "PostalAddress", "streetAddress": "Jl. Baros, Kp. Baru, Kel. Baros, Kec. Baros",
                  "addressLocality": "Kota Sukabumi", "addressRegion": "Jawa Barat", "postalCode": "43165", "addressCountry": "ID"}},
     {"@type": "Offer", "name": "Kapling (kavling) siap bangun di Kota Sukabumi",
