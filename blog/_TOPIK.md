@@ -19,7 +19,7 @@ Kerjakan dari atas. Angka = rata-rata pencarian per bulan. Kata kunci target waj
 - [x] Perumahan di Cibeureum, Kota Sukabumi: gambaran wilayah dan fasilitas — target "perumahan cibeureum sukabumi" (140; tautkan Pesona Limusnunggal & Jembatan Merah Indah) — 2026-12-01 perumahan-cibeureum-sukabumi
 - [x] Perumahan di Baros, Kota Sukabumi: gambaran wilayah dan fasilitas — target "perumahan baros sukabumi" (90; tautkan Garuda, Bukit Baros, Baros Pentas) — 2026-12-02 perumahan-baros-sukabumi
 - [x] HGB jadi SHM: syarat dan prosesnya — target "hgb jadi shm" (50) — 2026-12-03 hgb-jadi-shm
-- [ ] Biaya-biaya saat membeli tanah: BPHTB, PPh penjual, biaya PPAT — target "biaya beli tanah"
+- [x] Biaya-biaya saat membeli tanah: BPHTB, PPh penjual, biaya PPAT — target "biaya beli tanah" — 2026-12-03 biaya-beli-tanah
 - [ ] Harga tanah di Kota Sukabumi per meter: cara membaca harga per kecamatan — target "harga tanah sukabumi per meter" (110+90+70). JANGAN tulis harga Exres; hanya cara menilai harga dan faktor yang memengaruhi, kecuali Pak Irpan sudah memberi angka resmi.
 
 ## Topik lain
