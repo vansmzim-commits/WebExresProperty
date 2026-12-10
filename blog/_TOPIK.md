@@ -23,7 +23,7 @@ Kerjakan dari atas. Angka = rata-rata pencarian per bulan. Kata kunci target waj
 - [x] Harga tanah di Kota Sukabumi per meter: cara membaca harga per kecamatan — target "harga tanah sukabumi per meter" (110+90+70). JANGAN tulis harga Exres; hanya cara menilai harga dan faktor yang memengaruhi, kecuali Pak Irpan sudah memberi angka resmi. — 2026-12-10 harga-tanah-sukabumi-per-meter (memakai harga resmi Exres dari AUTOPOST)
 
 ## Topik lain
-- [ ] Girik, letter C, dan SHM: bedanya dan risikonya
+- [x] Girik, letter C, dan SHM: bedanya dan risikonya — 2026-12-11 girik-letter-c-dan-shm
 - [ ] Tips memilih lokasi kavling: akses jalan, air, listrik, banjir
 - [ ] Mengenal PBG dan SLF untuk rumah tinggal
 - [ ] Cash keras vs cicilan bertahap ke pengembang: untung-rugi
