@@ -24,7 +24,7 @@ Kerjakan dari atas. Angka = rata-rata pencarian per bulan. Kata kunci target waj
 
 ## Topik lain
 - [x] Girik, letter C, dan SHM: bedanya dan risikonya — 2026-12-11 girik-letter-c-dan-shm
-- [ ] Tips memilih lokasi kavling: akses jalan, air, listrik, banjir
+- [x] Tips memilih lokasi kavling: akses jalan, air, listrik, banjir — 2026-12-14 tips-memilih-lokasi-kavling
 - [ ] Mengenal PBG dan SLF untuk rumah tinggal
 - [ ] Cash keras vs cicilan bertahap ke pengembang: untung-rugi
 - [ ] Kenapa tanah termasuk investasi jangka panjang yang stabil (tanpa janji imbal hasil)
