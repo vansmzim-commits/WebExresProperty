@@ -622,6 +622,8 @@ document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&
 <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:#0B5D3B">Nama<input type="text" placeholder="Nama lengkap" data-on="setNama" style="font:inherit;font-weight:500;color:#1F2A24;padding:12px;border:1px solid #BFC9C2;border-radius:8px;min-height:46px;background:#FFFFFF"></label>
 <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:#0B5D3B">Nomor WhatsApp<input type="tel" placeholder="08…" data-on="setHp" style="font:inherit;font-weight:500;color:#1F2A24;padding:12px;border:1px solid #BFC9C2;border-radius:8px;min-height:46px;background:#FFFFFF"></label>
 <label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:#0B5D3B">Tanggal survei<input type="date" data-on="setTgl" style="font:inherit;font-weight:500;color:#1F2A24;padding:12px;border:1px solid #BFC9C2;border-radius:8px;min-height:46px;background:#FFFFFF"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:#0B5D3B">Kawasan yang diminati<input type="text" placeholder="Contoh: Pesona Limusnunggal" data-on="setKawasan" style="font:inherit;font-weight:500;color:#1F2A24;padding:12px;border:1px solid #BFC9C2;border-radius:8px;min-height:46px;background:#FFFFFF"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:#0B5D3B">Catatan (opsional)<input type="text" placeholder="Misal: pagi hari, bawa anak" data-on="setCatatan" style="font:inherit;font-weight:500;color:#1F2A24;padding:12px;border:1px solid #BFC9C2;border-radius:8px;min-height:46px;background:#FFFFFF"></label>
 <a href="#" id="wa-survei" target="_blank" rel="noopener" style="background:#B56A2D;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:18px;padding:12px;border-radius:8px;min-height:52px;display:flex;align-items:center;justify-content:center">Kirim &amp; lanjut ke WhatsApp</a>
 </form>
 </div>
@@ -688,12 +690,16 @@ class Component extends DCLogic {
     if (this.state.nama) t.push('Nama: ' + this.state.nama);
     if (this.state.hp) t.push('No. WA: ' + this.state.hp);
     if (this.state.tgl) t.push('Tanggal survei: ' + this.state.tgl);
+    if (this.state.kawasan) t.push('Kawasan: ' + this.state.kawasan);
+    if (this.state.catatan) t.push('Catatan: ' + this.state.catatan);
     return {
       blocks, sel: cur.sel,
       waSurvei: 'https://wa.me/6285864376785?text=' + encodeURIComponent(t.join('\n')),
       setNama: (e) => this.setState({ nama: e.target.value }),
       setHp: (e) => this.setState({ hp: e.target.value }),
-      setTgl: (e) => this.setState({ tgl: e.target.value })
+      setTgl: (e) => this.setState({ tgl: e.target.value }),
+      setKawasan: (e) => this.setState({ kawasan: e.target.value }),
+      setCatatan: (e) => this.setState({ catatan: e.target.value })
     };
   }
 }
