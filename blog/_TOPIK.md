@@ -26,7 +26,7 @@ Kerjakan dari atas. Angka = rata-rata pencarian per bulan. Kata kunci target waj
 - [x] Girik, letter C, dan SHM: bedanya dan risikonya — 2026-12-11 girik-letter-c-dan-shm
 - [x] Tips memilih lokasi kavling: akses jalan, air, listrik, banjir — 2026-12-14 tips-memilih-lokasi-kavling
 - [x] Mengenal PBG dan SLF untuk rumah tinggal — 2026-12-15 pbg-dan-slf-rumah-tinggal
-- [ ] Cash keras vs cicilan bertahap ke pengembang: untung-rugi
+- [x] Cash keras vs cicilan bertahap ke pengembang: untung-rugi — 2026-12-16 cash-keras-vs-cicilan-bertahap
 - [ ] Kenapa tanah termasuk investasi jangka panjang yang stabil (tanpa janji imbal hasil)
 - [ ] Ukuran kavling ideal untuk rumah keluarga
 - [ ] Cara membaca siteplan perumahan dan kavling
