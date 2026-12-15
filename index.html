@@ -766,9 +766,9 @@ class Component extends DCLogic {
       var W=340,H=150,b=22,top=18,mx=(tanah*Math.pow(1+nk,10)+bangun)||1,bw=(W-10)/11-6,out='';
       for(var n=0;n<=10;n++){
         var tv=tanah*Math.pow(1+nk,n),x=5+n*((W-10)/11)+3;
-        var hb=(H-b-top)*bangun/mx,ht=(H-b-top)*tv/mx,yb=H-b-hb,yt=yb-ht;
+        var hb=(H-b-top)*bangun/mx,htb=(H-b-top)*tv/mx,yb=H-b-hb,yt=yb-htb;
         out+='<rect x="'+x.toFixed(1)+'" y="'+yb.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+hb.toFixed(1)+'" fill="#9FC4AE"><title>Tahun '+n+': bangunan '+rp(bangun)+'</title></rect>';
-        out+='<rect x="'+x.toFixed(1)+'" y="'+yt.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+ht.toFixed(1)+'" fill="'+(n===0||n===5||n===10?'#D9B893':'#B9A27F')+'"><title>Tahun '+n+': total '+rp(tv+bangun)+'</title></rect>';
+        out+='<rect x="'+x.toFixed(1)+'" y="'+yt.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+htb.toFixed(1)+'" fill="'+(n===0||n===5||n===10?'#D9B893':'#B9A27F')+'"><title>Tahun '+n+': total '+rp(tv+bangun)+'</title></rect>';
         if(n===0||n===5||n===10){out+='<text x="'+(n===10?x+bw:(n===0?x:x+bw/2)).toFixed(1)+'" y="'+(yt-5).toFixed(1)+'" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="'+(n===10?'end':(n===0?'start':'middle'))+'">'+rp(tv+bangun).replace(' juta',' jt').replace(' miliar',' M')+'</text>';}
         out+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(H-6)+'" font-size="9" fill="#C9DCCF" text-anchor="middle">'+(n===0?'Kini':n)+'</text>';
       }
