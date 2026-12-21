@@ -28,7 +28,7 @@ Kerjakan dari atas. Angka = rata-rata pencarian per bulan. Kata kunci target waj
 - [x] Mengenal PBG dan SLF untuk rumah tinggal — 2026-12-15 pbg-dan-slf-rumah-tinggal
 - [x] Cash keras vs cicilan bertahap ke pengembang: untung-rugi — 2026-12-16 cash-keras-vs-cicilan-bertahap
 - [x] Kenapa tanah termasuk investasi jangka panjang yang stabil (tanpa janji imbal hasil) — 2026-12-21 investasi-tanah-jangka-panjang
-- [ ] Ukuran kavling ideal untuk rumah keluarga
+- [x] Ukuran kavling ideal untuk rumah keluarga — 2026-12-22 ukuran-kavling-ideal-rumah-keluarga
 - [ ] Cara membaca siteplan perumahan dan kavling
 - [ ] Mengenal KDB, KLB, dan garis sempadan bangunan
 - [ ] Persiapan sebelum survei lokasi kavling: daftar yang perlu dibawa & ditanyakan
