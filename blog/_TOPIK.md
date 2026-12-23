@@ -30,7 +30,7 @@ Kerjakan dari atas. Angka = rata-rata pencarian per bulan. Kata kunci target waj
 - [x] Kenapa tanah termasuk investasi jangka panjang yang stabil (tanpa janji imbal hasil) — 2026-12-21 investasi-tanah-jangka-panjang
 - [x] Ukuran kavling ideal untuk rumah keluarga — 2026-12-22 ukuran-kavling-ideal-rumah-keluarga
 - [x] Cara membaca siteplan perumahan dan kavling — 2026-12-23 cara-membaca-siteplan-perumahan
-- [ ] Mengenal KDB, KLB, dan garis sempadan bangunan
+- [x] Mengenal KDB, KLB, dan garis sempadan bangunan — 2026-12-24 kdb-klb-garis-sempadan-bangunan
 - [ ] Persiapan sebelum survei lokasi kavling: daftar yang perlu dibawa & ditanyakan
 - [ ] Desain rumah tropis yang cocok untuk iklim Sukabumi
 - [ ] Rumah tumbuh: membangun bertahap sesuai anggaran
