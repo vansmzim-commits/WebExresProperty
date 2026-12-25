@@ -32,7 +32,7 @@ Kerjakan dari atas. Angka = rata-rata pencarian per bulan. Kata kunci target waj
 - [x] Cara membaca siteplan perumahan dan kavling — 2026-12-23 cara-membaca-siteplan-perumahan
 - [x] Mengenal KDB, KLB, dan garis sempadan bangunan — 2026-12-24 kdb-klb-garis-sempadan-bangunan
 - [x] Persiapan sebelum survei lokasi kavling: daftar yang perlu dibawa & ditanyakan — 2026-12-25 survei-lokasi-kavling
-- [ ] Desain rumah tropis yang cocok untuk iklim Sukabumi
+- [x] Desain rumah tropis yang cocok untuk iklim Sukabumi — 2026-12-26 desain-rumah-tropis-sukabumi
 - [ ] Rumah tumbuh: membangun bertahap sesuai anggaran
 - [ ] Menghitung RAB sederhana untuk rumah satu lantai
 - [ ] Pajak Bumi dan Bangunan (PBB): cara cek dan bayar
