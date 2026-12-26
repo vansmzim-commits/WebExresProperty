@@ -33,7 +33,7 @@ Kerjakan dari atas. Angka = rata-rata pencarian per bulan. Kata kunci target waj
 - [x] Mengenal KDB, KLB, dan garis sempadan bangunan — 2026-12-24 kdb-klb-garis-sempadan-bangunan
 - [x] Persiapan sebelum survei lokasi kavling: daftar yang perlu dibawa & ditanyakan — 2026-12-25 survei-lokasi-kavling
 - [x] Desain rumah tropis yang cocok untuk iklim Sukabumi — 2026-12-26 desain-rumah-tropis-sukabumi
-- [ ] Rumah tumbuh: membangun bertahap sesuai anggaran
+- [x] Rumah tumbuh: membangun bertahap sesuai anggaran — 2026-12-27 rumah-tumbuh
 - [ ] Menghitung RAB sederhana untuk rumah satu lantai
 - [ ] Pajak Bumi dan Bangunan (PBB): cara cek dan bayar
 - [ ] Waris dan hibah tanah: hal dasar yang perlu diketahui
