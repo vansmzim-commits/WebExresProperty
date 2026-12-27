@@ -34,7 +34,7 @@ Kerjakan dari atas. Angka = rata-rata pencarian per bulan. Kata kunci target waj
 - [x] Persiapan sebelum survei lokasi kavling: daftar yang perlu dibawa & ditanyakan — 2026-12-25 survei-lokasi-kavling
 - [x] Desain rumah tropis yang cocok untuk iklim Sukabumi — 2026-12-26 desain-rumah-tropis-sukabumi
 - [x] Rumah tumbuh: membangun bertahap sesuai anggaran — 2026-12-27 rumah-tumbuh
-- [ ] Menghitung RAB sederhana untuk rumah satu lantai
+- [x] Menghitung RAB sederhana untuk rumah satu lantai — 2026-12-28 menghitung-rab-rumah-satu-lantai
 - [ ] Pajak Bumi dan Bangunan (PBB): cara cek dan bayar
 - [ ] Waris dan hibah tanah: hal dasar yang perlu diketahui
 - [ ] Checklist serah terima rumah dari kontraktor
