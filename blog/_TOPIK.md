@@ -35,7 +35,7 @@ Kerjakan dari atas. Angka = rata-rata pencarian per bulan. Kata kunci target waj
 - [x] Desain rumah tropis yang cocok untuk iklim Sukabumi — 2026-12-26 desain-rumah-tropis-sukabumi
 - [x] Rumah tumbuh: membangun bertahap sesuai anggaran — 2026-12-27 rumah-tumbuh
 - [x] Menghitung RAB sederhana untuk rumah satu lantai — 2026-12-28 menghitung-rab-rumah-satu-lantai
-- [ ] Pajak Bumi dan Bangunan (PBB): cara cek dan bayar
+- [x] Pajak Bumi dan Bangunan (PBB): cara cek dan bayar — 2026-12-29 cara-cek-pbb-dan-bayar
 - [ ] Waris dan hibah tanah: hal dasar yang perlu diketahui
 - [ ] Checklist serah terima rumah dari kontraktor
 - [ ] Mengenal fasum dan fasos di kawasan perumahan
