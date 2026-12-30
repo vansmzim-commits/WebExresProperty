@@ -37,7 +37,7 @@ Kerjakan dari atas. Angka = rata-rata pencarian per bulan. Kata kunci target waj
 - [x] Menghitung RAB sederhana untuk rumah satu lantai — 2026-12-28 menghitung-rab-rumah-satu-lantai
 - [x] Pajak Bumi dan Bangunan (PBB): cara cek dan bayar — 2026-12-29 cara-cek-pbb-dan-bayar
 - [x] Waris dan hibah tanah: hal dasar yang perlu diketahui — 2026-12-30 waris-dan-hibah-tanah
-- [ ] Checklist serah terima rumah dari kontraktor
+- [x] Checklist serah terima rumah dari kontraktor — 2026-12-31 checklist-serah-terima-rumah
 - [ ] Mengenal fasum dan fasos di kawasan perumahan
 - [ ] Tanda kavling yang perlu diwaspadai (red flag) saat membeli
 - [ ] Sertifikat elektronik (sertipikat-el) dari BPN: apa yang perlu diketahui
