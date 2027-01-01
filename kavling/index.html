@@ -282,6 +282,7 @@ var ATUR = {
     a.addEventListener('click',function(){
       if(!live) return;
       if(window.fbq) fbq('track','Contact',{content_name:ATUR.halaman,content_category:a.dataset.wa},{eventID:kode+'-'+a.dataset.wa});
+      if(window.fbq && !ambil('ex_lead')){ fbq('track','Lead',{content_name:ATUR.halaman},{eventID:kode+'-lead'}); simpan('ex_lead','1'); }  // satu Lead per kunjungan, untuk optimasi iklan
       if(window.gtag) gtag('event','conversion',{send_to:ATUR.googleKonversi});
     });
   });
