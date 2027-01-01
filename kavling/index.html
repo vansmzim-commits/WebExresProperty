@@ -23,13 +23,13 @@ p{max-width:60ch}
 .btn:hover{background:var(--hijau)}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--oranye);outline-offset:3px}
 
-.hero{background:linear-gradient(#a9c7ea,#b3d0f2 62%,#c3dbf6);overflow:hidden}
-.top{display:flex;justify-content:flex-end;padding-top:20px}
-.top img{width:116px}
-.hero .isi{padding-top:6px;padding-bottom:10px;position:relative;z-index:1}
+.hero{background:linear-gradient(#c9def5,#e6ecf7 70%,#eceef6);overflow:hidden}
+.top{padding-top:22px}
+.top img{width:148px;height:auto;display:block}
+.hero .isi{padding-top:22px;padding-bottom:10px;position:relative;z-index:1}
 .hero p{font-size:clamp(18px,2.6vw,23px);line-height:1.45;margin:18px 0 24px;max-width:30ch}
-.foto{margin-top:-20px;-webkit-mask:linear-gradient(transparent,#000 24%);mask:linear-gradient(transparent,#000 24%)}
-.foto img{height:clamp(270px,46vw,560px);object-fit:cover;object-position:50% 60%}
+.foto{margin-top:-34px;-webkit-mask:linear-gradient(transparent,#000 30%);mask:linear-gradient(transparent,#000 30%)}
+.foto img{width:100%;height:clamp(330px,92vw,560px);object-fit:cover;object-position:50% 42%}
 
 section{padding:64px 0}
 .baris{border-top:0}
@@ -88,6 +88,14 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid rgba(255,255,255,.3
  .rumah img:first-child{grid-row:1/3}
  .akhir .w{padding-top:230px}
 }
+@media(min-width:1000px){
+ .hero{display:grid;grid-template-columns:1fr 1fr}
+ .hero>.w{width:100%;max-width:520px;margin:0 0 0 auto;padding-bottom:48px}
+ .top{padding-top:32px}.top img{width:160px}.hero .isi{padding-top:28px}
+ .hero h1{font-size:50px}
+ .foto{margin:0;-webkit-mask:none;mask:none;position:relative}
+ .foto img{position:absolute;inset:0;height:100%}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <!-- Konektor Tracking Code -->
@@ -105,14 +113,14 @@ konektor('track', 'PageView');
 
 <header class="hero">
   <div class="w">
-    <div class="top"><img src="../assets/img/logo-exres.png" alt="Exres Property" width="227" height="176"></div>
+    <div class="top"><img src="img/logo.webp?v=2" alt="Exres Property" width="600" height="466"></div>
     <div class="isi">
       <h1>Tanahnya dulu. Rumahnya menyusul.</h1>
       <p>Kavling di Kota Sukabumi mulai Rp1,2&nbsp;juta/m². Sudah termasuk surat sampai SHM atas nama Anda.</p>
       <a class="btn" data-wa="hero" data-pesan="Halo Exres Property, saya mau tanya kavling yang masih tersedia.">Tanya kavling tersedia</a>
     </div>
   </div>
-  <div class="foto"><img src="img/hero.webp" alt="Lahan kavling Exres di Sukabumi dengan latar perbukitan" width="1080" height="650" fetchpriority="high"></div>
+  <div class="foto"><img src="img/hero.webp?v=2" alt="Jalan beraspal di kawasan Exres dengan lahan kavling di kiri dan kanannya" width="1200" height="1200" fetchpriority="high"></div>
 </header>
 
 <section class="hitung" id="harga">
