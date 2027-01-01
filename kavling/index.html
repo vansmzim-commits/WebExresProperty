@@ -77,6 +77,7 @@ details p{padding:0 0 18px}
 footer{margin-top:48px;padding-top:18px;border-top:1px solid rgba(255,255,255,.35);font-size:14px;line-height:1.6}
 
 .lengket{position:fixed;left:0;right:0;bottom:0;z-index:9;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);border-top:1px solid rgba(7,57,31,.15)}
+.lengket{transition:transform .2s}.lengket.sembunyi{transform:translateY(110%);visibility:hidden}
 .lengket .btn{width:100%;max-width:520px;display:flex;margin:0 auto}
 @media(min-width:800px){
  section{padding:92px 0}
@@ -277,6 +278,9 @@ var ATUR = {
   $('tanah').addEventListener('input',hitung);
   document.querySelectorAll('[name=tipe]').forEach(function(r){r.addEventListener('change',hitung)});
   hitung(); tombol.forEach(tautan);
+
+  /* Tombol bawah muncul setelah tombol utama terlewat */
+  if('IntersectionObserver' in window) new IntersectionObserver(function(e){document.querySelector('.lengket').classList.toggle('sembunyi',e[0].isIntersecting)}).observe(document.querySelector('[data-wa=hero]'));
 })();
 </script>
 </body>
