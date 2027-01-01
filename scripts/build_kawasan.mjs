@@ -32,7 +32,7 @@ const KAWASAN = [
 <p>Siteplan pemasaran 2019 untuk Blok A1–A6 memuat 61 kavling. Siteplan resmi kami tunjukkan saat survei.</p>
 <h2>Waktu tempuh dari Pesona Limusnunggal</h2>
 <table><tr><th>Tujuan</th><th>Waktu berkendara</th><th>Jarak</th></tr>
-<tr><td>Simpang Tol Sukabumi Timur</td><td>± 12 menit</td><td>4,4 km</td></tr>
+<tr><td>Simpang Tol Sukabumi Timur (belum beroperasi)</td><td>± 12 menit</td><td>4,4 km</td></tr>
 <tr><td>Stasiun Sukabumi</td><td>± 13 menit</td><td>4,2 km</td></tr>
 <tr><td>RSUD R. Syamsudin, SH</td><td>± 13 menit</td><td>4,6 km</td></tr>
 <tr><td>Universitas Muhammadiyah Sukabumi</td><td>± 13 menit</td><td>4,4 km</td></tr></table>
