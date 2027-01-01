@@ -134,10 +134,10 @@ konektor('track', 'PageView');
       <div class="hasil">
         <div class="baris" aria-live="polite">
           <div><b id="rTanah">Tanah 100 m²</b><b id="hTanah">Rp120 juta</b><span style="text-align:left;grid-column:1/-1">× Rp1,2 juta/m²</span></div>
-          <div id="brsRumah"><b id="rRumah">Bangunan 36 m²</b><b id="hRumah">Rp108 juta</b><span style="text-align:left;grid-column:1/-1">× Rp3 juta/m²</span></div>
+          <div id="brsRumah"><b id="rRumah">Bangunan 36 m²</b><b id="hRumah">Rp126 juta</b><span style="text-align:left;grid-column:1/-1">× Rp3,5 juta/m²</span></div>
         </div>
-        <div class="total"><span>Total mulai</span><span id="hTotal">Rp228 juta</span></div>
-        <p class="kecil">Bangunan spek Standar. Harga tanah Rp1,2–1,5 juta/m² dan bangunan Rp3–4 juta/m², tergantung kawasan, posisi, dan spek. Harga dapat berubah.</p>
+        <div class="total"><span>Total mulai</span><span id="hTotal">Rp246 juta</span></div>
+        <p class="kecil">Bangunan spek Standar. Harga tanah Rp1,2–1,5 juta/m² dan bangunan Rp3,5–4 juta/m², tergantung kawasan, posisi, dan spek. Harga dapat berubah.</p>
         <a class="btn" id="btnHitung" data-wa="kalkulator">Kirim hitungan ini ke WhatsApp</a>
       </div>
     </div>
@@ -267,7 +267,7 @@ var ATUR = {
   var $=function(i){return document.getElementById(i)};
   function rp(j){return 'Rp'+j.toLocaleString('id-ID',{maximumFractionDigits:1})+' juta'}
   function hitung(){
-    var t=+$('tanah').value, b=+document.querySelector('[name=tipe]:checked').value, ht=Math.round(t*12)/10, hb=b*3;
+    var t=+$('tanah').value, b=+document.querySelector('[name=tipe]:checked').value, ht=Math.round(t*12)/10, hb=b*3.5;
     $('oTanah').textContent=t+' m²'; $('rTanah').textContent='Tanah '+t+' m²'; $('hTanah').textContent=rp(ht);
     $('brsRumah').hidden=!b; $('brsRumah').style.display=b?'':'none';
     $('rRumah').textContent='Bangunan '+b+' m²'; $('hRumah').textContent=rp(hb); $('hTotal').textContent=rp(ht+hb);

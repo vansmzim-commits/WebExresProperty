@@ -42,8 +42,8 @@ FAQ = [
      'Kami tidak bekerja sama dengan bank (tanpa KPR, tanpa BI checking). Pilihannya cash keras atau cash tempo dengan cicilan paling lama 12 bulan. '
      'Besaran uang muka dibicarakan saat survei lokasi.'),
     ('Apakah bisa sekaligus dibangunkan rumah?',
-     'Bisa. Anda boleh membeli tanahnya dulu, lalu membangun rumah sesuai model dan budget. Biaya bangun mulai Rp3 juta/m² (Standar), '
-     'Rp3,5 juta/m² (Menengah), sampai Rp4 juta/m² (Atas). Contoh: tanah 100 m² + rumah tipe 36 mulai sekitar Rp228 juta.'),
+     'Bisa. Anda boleh membeli tanahnya dulu, lalu membangun rumah sesuai model dan budget. Biaya bangun mulai Rp3,5 juta/m² (Standar) '
+     'sampai Rp4 juta/m² (Atas). Contoh: tanah 100 m² + rumah tipe 36 mulai sekitar Rp246 juta.'),
     ('Sertifikatnya apa?',
      'SHM (Sertifikat Hak Milik) dibalik nama atas nama pembeli. Biaya AJB, BPHTB, dan balik nama sudah termasuk dalam harga tanah.'),
     ('Di mana kantor EXRES dan bagaimana cara survei?',
@@ -96,7 +96,7 @@ html = f'''<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name
 <li><b>Lokasi:</b> semua kawasan ada di Kota Sukabumi: Kec. Cibeureum, Baros, dan Citamiang.</li>
 <li><b>Harga sudah termasuk</b> AJB, BPHTB, dan balik nama SHM. Tidak ada biaya surat tambahan.</li>
 <li><b>Tanpa bank:</b> tanpa KPR, tanpa BI checking, tanpa bunga. Cash keras atau cash tempo sampai 12 bulan.</li>
-<li><b>Beli tanah dulu</b>, bangun rumah kapan saja dengan model dan ukuran sesuai budget (mulai Rp3 juta/m²).</li>
+<li><b>Beli tanah dulu</b>, bangun rumah kapan saja dengan model dan ukuran sesuai budget (mulai Rp3,5 juta/m²).</li>
 </ul>
 <h2>Kawasan kapling EXRES di Kota Sukabumi</h2>
 <table><thead><tr><th>Kawasan</th><th>Wilayah</th><th>Luas kawasan</th></tr></thead><tbody>{rows}</tbody></table>
@@ -104,7 +104,7 @@ html = f'''<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name
 <h2>Contoh hitungan</h2>
 <table><thead><tr><th>Pilihan</th><th>Perkiraan harga</th></tr></thead><tbody>
 <tr><td>Kavling 100 m² saja</td><td>Rp120–150 juta</td></tr>
-<tr><td>Tanah 100 m² + rumah tipe 36 (spek Standar)</td><td>mulai Rp228 juta</td></tr>
+<tr><td>Tanah 100 m² + rumah tipe 36 (spek Standar)</td><td>mulai Rp246 juta</td></tr>
 </tbody></table>
 <p>Hitung sendiri kombinasi luas tanah, tipe rumah, dan spek di <a href="../#simulasi">kalkulator simulasi harga</a>.</p>
 <h2>Pertanyaan yang sering diajukan</h2>
