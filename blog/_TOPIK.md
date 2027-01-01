@@ -26,18 +26,18 @@ Kerjakan dari atas. Angka = rata-rata pencarian per bulan. Kata kunci target waj
 - [x] Girik, letter C, dan SHM: bedanya dan risikonya — 2026-12-11 girik-letter-c-dan-shm
 - [x] Tips memilih lokasi kavling: akses jalan, air, listrik, banjir — 2026-12-14 tips-memilih-lokasi-kavling
 - [x] Mengenal PBG dan SLF untuk rumah tinggal — 2026-12-15 pbg-dan-slf-rumah-tinggal
-- [ ] Cash keras vs cicilan bertahap ke pengembang: untung-rugi
-- [ ] Kenapa tanah termasuk investasi jangka panjang yang stabil (tanpa janji imbal hasil)
-- [ ] Ukuran kavling ideal untuk rumah keluarga
-- [ ] Cara membaca siteplan perumahan dan kavling
-- [ ] Mengenal KDB, KLB, dan garis sempadan bangunan
-- [ ] Persiapan sebelum survei lokasi kavling: daftar yang perlu dibawa & ditanyakan
-- [ ] Desain rumah tropis yang cocok untuk iklim Sukabumi
-- [ ] Rumah tumbuh: membangun bertahap sesuai anggaran
-- [ ] Menghitung RAB sederhana untuk rumah satu lantai
-- [ ] Pajak Bumi dan Bangunan (PBB): cara cek dan bayar
-- [ ] Waris dan hibah tanah: hal dasar yang perlu diketahui
-- [ ] Checklist serah terima rumah dari kontraktor
+- [x] Cash keras vs cicilan bertahap ke pengembang: untung-rugi — 2026-12-16 cash-keras-vs-cicilan-bertahap
+- [x] Kenapa tanah termasuk investasi jangka panjang yang stabil (tanpa janji imbal hasil) — 2026-12-21 investasi-tanah-jangka-panjang
+- [x] Ukuran kavling ideal untuk rumah keluarga — 2026-12-22 ukuran-kavling-ideal-rumah-keluarga
+- [x] Cara membaca siteplan perumahan dan kavling — 2026-12-23 cara-membaca-siteplan-perumahan
+- [x] Mengenal KDB, KLB, dan garis sempadan bangunan — 2026-12-24 kdb-klb-garis-sempadan-bangunan
+- [x] Persiapan sebelum survei lokasi kavling: daftar yang perlu dibawa & ditanyakan — 2026-12-25 survei-lokasi-kavling
+- [x] Desain rumah tropis yang cocok untuk iklim Sukabumi — 2026-12-26 desain-rumah-tropis-sukabumi
+- [x] Rumah tumbuh: membangun bertahap sesuai anggaran — 2026-12-27 rumah-tumbuh
+- [x] Menghitung RAB sederhana untuk rumah satu lantai — 2026-12-28 menghitung-rab-rumah-satu-lantai
+- [x] Pajak Bumi dan Bangunan (PBB): cara cek dan bayar — 2026-12-29 cara-cek-pbb-dan-bayar
+- [x] Waris dan hibah tanah: hal dasar yang perlu diketahui — 2026-12-30 waris-dan-hibah-tanah
+- [x] Checklist serah terima rumah dari kontraktor — 2026-12-31 checklist-serah-terima-rumah
 - [ ] Mengenal fasum dan fasos di kawasan perumahan
 - [ ] Tanda kavling yang perlu diwaspadai (red flag) saat membeli
 - [ ] Sertifikat elektronik (sertipikat-el) dari BPN: apa yang perlu diketahui
