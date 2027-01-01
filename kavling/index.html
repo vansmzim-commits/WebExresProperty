@@ -16,7 +16,8 @@ body{font:500 17px/1.55 Montserrat,system-ui,sans-serif;color:var(--hijau);backg
 img{display:block;width:100%;height:auto}
 .w{max-width:1040px;margin:0 auto;padding:0 22px}
 h1,h2{font-weight:700;letter-spacing:-.025em;line-height:1.08;text-wrap:balance}
-h1{font-size:clamp(42px,10.5vw,78px)}
+h1{font-size:clamp(27px,8.7vw,68px)}
+h3{font-size:21px;font-weight:700;line-height:1.25;letter-spacing:-.01em;margin-bottom:8px}
 h2{font-size:clamp(31px,6.6vw,50px);margin-bottom:22px}
 p{max-width:60ch}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:14px 26px;border-radius:10px;background:var(--hijau2);color:#fff;font:700 17px/1.25 Montserrat,sans-serif;text-decoration:none;border:0;text-align:center}
@@ -29,9 +30,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .hero .isi{padding-top:18px;padding-bottom:10px;position:relative;z-index:1}
 .hero p{font-size:clamp(18px,2.6vw,23px);line-height:1.45;margin:18px 0 24px;max-width:30ch}
 .foto{margin-top:-34px;-webkit-mask:linear-gradient(transparent,#000 30%);mask:linear-gradient(transparent,#000 30%)}
-.foto img{width:100%;height:clamp(330px,92vw,560px);object-fit:cover;object-position:50% 42%}
+.foto img{width:100%;height:clamp(250px,68vw,520px);object-fit:cover;object-position:50% 42%}
 
-section{padding:64px 0}
+section{padding:54px 0}
+.hero p.bukti{font-size:16px;font-weight:600;margin:14px 0 0;max-width:36ch}
+.taut{color:var(--hijau2);font-weight:700;text-underline-offset:5px;display:inline-block;padding:8px 0}
+.bayar{margin-top:16px;padding-top:16px;border-top:1.5px solid var(--garis)}
+.langkah{list-style:none;padding:0;counter-reset:l}
+.langkah li{counter-increment:l;position:relative;padding:0 0 20px 46px}
+.langkah li::before{content:counter(l);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--hijau2);color:#fff;font-weight:700;font-size:16px;display:grid;place-items:center}
+.langkah b{display:block;font-size:19px;line-height:1.5}
 .baris{border-top:0}
 .baris>div{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;align-items:baseline;padding:15px 0;border-bottom:1.5px solid var(--garis)}
 .baris b{font-size:19px;font-weight:700;white-space:nowrap}
@@ -52,7 +60,8 @@ input[type=range]{width:100%;height:36px;accent-color:var(--hijau2)}
 .pil input:focus-visible+span{outline:3px solid var(--oranye);outline-offset:3px}
 .hasil .btn{width:100%;margin-top:18px}
 
-.rumah{display:grid;gap:14px}
+.rumah{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.rumah img:first-child{grid-column:1/-1}
 .rumah img{border-radius:12px;aspect-ratio:3/2;object-fit:cover}
 
 .lok{background:var(--awan)}
@@ -85,14 +94,14 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid rgba(255,255,255,.3
  .hitung .dua{align-items:start}
  .rumah{grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr}
  .rumah img{height:100%;aspect-ratio:auto}
- .rumah img:first-child{grid-row:1/3}
+ .rumah img:first-child{grid-row:1/3;grid-column:1}
  .akhir .w{padding-top:230px}
 }
 @media(min-width:1000px){
  .hero{display:grid;grid-template-columns:1fr 1fr}
  .hero>.w{width:100%;max-width:520px;margin:0 0 0 auto;padding-bottom:48px}
  .top{padding-top:32px}.top img{width:112px}.hero .isi{padding-top:28px}
- .hero h1{font-size:50px}
+ .hero h1{font-size:43px}
  .foto{margin:0;-webkit-mask:none;mask:none;position:relative}
  .foto img{position:absolute;inset:0;height:100%}
 }
@@ -115,17 +124,35 @@ konektor('track', 'PageView');
   <div class="w">
     <div class="top"><img src="img/logo.webp?v=2" alt="Exres Property" width="600" height="466"></div>
     <div class="isi">
-      <h1>Tanahnya dulu. Rumahnya menyusul.</h1>
-      <p>Kavling di Kota Sukabumi mulai Rp1,2&nbsp;juta/m². Sudah termasuk surat sampai SHM atas nama Anda.</p>
+      <h1>Kavling SHM di Kota&nbsp;Sukabumi, mulai&nbsp;Rp1,2&nbsp;juta/m².</h1>
+      <p>Tanahnya dulu, rumahnya menyusul. Harga sudah termasuk AJB, BPHTB, dan balik nama.</p>
       <a class="btn" data-wa="hero" data-pesan="Halo Exres Property, saya mau tanya kavling yang masih tersedia.">Tanya kavling tersedia</a>
+      <p class="bukti">Pengembang kavling sejak 1998, 10&nbsp;kawasan di Kota Sukabumi.</p>
     </div>
   </div>
   <div class="foto"><img src="img/hero.webp?v=2" alt="Jalan beraspal di kawasan Exres dengan lahan kavling di kiri dan kanannya" width="1200" height="1200" fetchpriority="high"></div>
 </header>
 
+<section class="lok" id="lokasi">
+  <div class="w dua">
+    <div>
+      <h2>Lokasinya di Limusnunggal, dekat Jl. Lingkar Selatan.</h2>
+      <p style="margin-bottom:8px">Kawasan Pesona Limusnunggal, Kecamatan Cibeureum. Waktu berkendara dari sana:</p>
+      <div class="baris">
+        <div><b>Tol Sukabumi Timur</b><span>± 12 menit</span></div>
+        <div><b>Stasiun Sukabumi</b><span>± 13 menit</span></div>
+        <div><b>RSUD R. Syamsudin</b><span>± 13 menit</span></div>
+      </div>
+      <p class="kecil" style="margin-top:12px">Menurut Google Maps, dicek 24 November 2026. Bisa berubah sesuai lalu lintas.</p>
+      <p style="margin-top:16px"><a class="taut" href="https://www.google.com/maps?q=-6.944481,106.940004" target="_blank" rel="noopener">Buka lokasinya di Google Maps</a></p>
+    </div>
+    <figure><img src="img/akses.webp" alt="Jalan aspal menuju kawasan Pesona Limusnunggal" loading="lazy" width="825" height="495"><figcaption class="kecil" style="margin-top:10px">Jalan aspal menuju kawasan. Mau lokasi lain? Kami punya kavling di beberapa kawasan, tanyakan lewat WhatsApp.</figcaption></figure>
+  </div>
+</section>
+
 <section class="hitung" id="harga">
   <div class="w">
-    <h2>Hitung harganya sendiri.</h2>
+    <h2>Hitung total harganya.</h2>
     <div class="dua">
       <div class="atur">
         <label for="tanah"><span>Luas tanah</span><span id="oTanah">100 m²</span></label>
@@ -133,8 +160,8 @@ konektor('track', 'PageView');
         <fieldset>
           <legend>Rumahnya</legend>
           <div class="pil">
-            <label><input type="radio" name="tipe" value="0"><span>Tanah saja</span></label>
-            <label><input type="radio" name="tipe" value="36" checked><span>Tipe 36</span></label>
+            <label><input type="radio" name="tipe" value="0" checked><span>Tanah saja</span></label>
+            <label><input type="radio" name="tipe" value="36"><span>Tipe 36</span></label>
             <label><input type="radio" name="tipe" value="45"><span>Tipe 45</span></label>
             <label><input type="radio" name="tipe" value="70"><span>Tipe 70</span></label>
           </div>
@@ -147,37 +174,39 @@ konektor('track', 'PageView');
         </div>
         <div class="total"><span>Total mulai</span><span id="hTotal">Rp246 juta</span></div>
         <p class="kecil">Bangunan spek Standar. Harga tanah Rp1,2–1,5 juta/m² dan bangunan Rp3,5–4 juta/m², tergantung kawasan, posisi, dan spek. Harga dapat berubah.</p>
+        <p class="bayar"><b>Bayarnya bisa dicicil.</b> Lunas sekaligus, atau DP lalu cicil langsung ke kami paling lama 12 bulan. Tanpa KPR bank.</p>
         <a class="btn" id="btnHitung" data-wa="kalkulator">Kirim hitungan ini ke WhatsApp</a>
       </div>
     </div>
   </div>
 </section>
 
-<section>
+<section id="aman">
   <div class="w dua">
     <div>
-      <h2>Harga tanah kami sudah termasuk ini.</h2>
+      <h2>Cek dulu suratnya, baru bayar.</h2>
+      <ol class="langkah">
+        <li><b>Survei ke lokasi.</b> Kami temani. Anda lihat sendiri tanah dan batasnya.</li>
+        <li><b>Lihat sertifikat asli dan siteplan.</b> Nomornya bisa Anda cocokkan di aplikasi Sentuh Tanahku dari ATR/BPN.</li>
+        <li><b>Sepakat tertulis.</b> Harga, DP, dan cicilan ditulis di surat perjanjian.</li>
+        <li><b>Terima SHM atas nama Anda.</b> Akta jual beli dan balik nama kami yang urus.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>Biaya surat yang sudah masuk harga tanah</h3>
       <div class="baris">
         <div><b>AJB</b><span>Akta jual beli di notaris/PPAT</span></div>
         <div><b>BPHTB</b><span>Pajak pembeli</span></div>
-        <div><b>Balik nama</b><span>Sampai SHM atas nama Anda</span></div>
+        <div><b>Balik nama</b><span>Sampai jadi nama Anda</span></div>
       </div>
-    </div>
-    <div>
-      <h2>Dua cara bayar, tanpa KPR bank.</h2>
-      <div class="baris">
-        <div><b>Cash keras</b><span>Lunas sekaligus</span></div>
-        <div><b>Cash tempo</b><span>DP, lalu cicil maks. 12 bulan</span></div>
-      </div>
-      <p class="kecil" style="margin-top:14px">Besaran DP dibicarakan saat survei, lalu ditulis di surat perjanjian.</p>
     </div>
   </div>
 </section>
 
-<section style="padding-top:0">
+<section id="rumah" style="padding-top:0">
   <div class="w">
-    <h2>Rumahnya mengikuti selera Anda.</h2>
-    <p style="margin-bottom:24px">Ketiganya rumah yang sudah kami bangun. Model, jumlah kamar, dan ukurannya Anda yang tentukan.</p>
+    <h2>Mau sekalian dibangun? Modelnya Anda pilih.</h2>
+    <p style="margin-bottom:24px">Ini rumah-rumah yang sudah kami bangun. Model, jumlah kamar, dan ukurannya Anda yang tentukan.</p>
     <div class="rumah">
       <img src="img/rumah-b.webp" alt="Rumah putih dengan atap pelana tinggi dan teras lebar" loading="lazy" width="800" height="533">
       <img src="img/rumah-a.webp" alt="Rumah beratap genteng oranye dengan pagar abu-abu" loading="lazy" width="800" height="533">
@@ -186,36 +215,21 @@ konektor('track', 'PageView');
   </div>
 </section>
 
-<section class="lok">
-  <div class="w dua">
-    <div>
-      <h2>Pesona Limusnunggal, dekat Jl. Lingkar Selatan.</h2>
-      <div class="baris">
-        <div><b>Tol Sukabumi Timur</b><span>± 12 menit</span></div>
-        <div><b>Stasiun Sukabumi</b><span>± 13 menit</span></div>
-        <div><b>RSUD R. Syamsudin</b><span>± 13 menit</span></div>
-      </div>
-      <p class="kecil" style="margin-top:14px">Waktu berkendara menurut Google Maps, dicek 24 November 2026. Bisa berubah sesuai lalu lintas.</p>
-    </div>
-    <figure><img src="img/jalan.webp" alt="Pengaspalan jalan di salah satu kawasan Exres" loading="lazy" width="1000" height="630"><figcaption class="kecil" style="margin-top:10px">Pengaspalan jalan di salah satu kawasan kami.</figcaption></figure>
-  </div>
-</section>
-
-<section>
+<section id="tanya" style="padding-top:0">
   <div class="w">
-    <h2>Sebelum Anda bertanya</h2>
-    <details><summary>Bisa lihat sertifikatnya dulu?</summary><p>Bisa. Sertifikat asli dan siteplan kami tunjukkan saat survei, sebelum Anda membayar.</p></details>
+    <h2>Yang sering ditanyakan</h2>
     <details><summary>Harus langsung bangun rumah?</summary><p>Tidak. Anda bisa membeli tanahnya dulu. Rumahnya dibangun saat Anda siap.</p></details>
-    <details><summary>Bisa KPR bank?</summary><p>Tidak. Pilihannya cash keras, atau cash tempo langsung ke Exres paling lama 12 bulan.</p></details>
-    <details><summary>Siapa Exres Property?</summary><p>PT Exres Jati Manggung, pengembang kavling di Kota Sukabumi sejak 1998, dengan 10 kawasan. Kantor kami di Jl. Baros, Kp. Baru, Kelurahan Baros.</p></details>
+    <details><summary>Ukuran berapa yang masih tersedia?</summary><p>Daftarnya terus berubah. Sebutkan ukuran atau anggaran Anda lewat WhatsApp, nanti kami kirim kavling yang masih ada.</p></details>
+    <details><summary>Berapa DP-nya?</summary><p>Besaran DP dibicarakan saat survei, lalu ditulis di surat perjanjian.</p></details>
+    <details><summary>Siapa Exres Property?</summary><p>PT Exres Jati Manggung, pengembang kavling di Kota Sukabumi sejak 1998. Kantor kami di Jl. Baros, Kp. Baru, Kelurahan Baros.</p></details>
   </div>
 </section>
 
-<section class="akhir">
+<section class="akhir" id="penutup">
   <div class="bg"><img src="img/survei.webp" alt="" loading="lazy"></div>
   <div class="w">
     <h2>Lihat lokasinya dulu sebelum memutuskan.</h2>
-    <p>Kami temani survei dan tunjukkan dokumennya. Anda sedang mencari apa?</p>
+    <p>Survei tidak mengharuskan Anda membeli. Anda sedang mencari apa?</p>
     <div class="pilih">
       <a class="btn" data-wa="akhir-tanah" data-pesan="Halo Exres Property, saya mencari tanah kavling saja.">Tanah kavling saja</a>
       <a class="btn" data-wa="akhir-rumah" data-pesan="Halo Exres Property, saya mencari tanah sekaligus bangun rumah.">Tanah dan bangun rumah</a>
@@ -231,7 +245,7 @@ konektor('track', 'PageView');
 /* ===== PENGATURAN PELACAKAN ===== */
 var ATUR = {
   wa: '6285864376785',
-  halaman: 'LP1',
+  halaman: 'LP2',
   metaPixel: '2176095889946793',                                   // isi ID pixel Exres
   googleAds: 'AW-18462923846',                     // sudah dipakai di website utama
   googleKonversi: 'AW-18462923846/_MstCM7UhL8dEMa45-NE',
@@ -285,7 +299,14 @@ var ATUR = {
   }
   $('tanah').addEventListener('input',hitung);
   document.querySelectorAll('[name=tipe]').forEach(function(r){r.addEventListener('change',hitung)});
+  if(/hitung|246|^b-/.test(iklan)) document.querySelector('[name=tipe][value="36"]').checked=true;
   hitung(); tombol.forEach(tautan);
+
+  /* Catat bagian yang benar-benar dilihat pengunjung */
+  if(live && window.fbq && 'IntersectionObserver' in window){
+    var mata=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){mata.unobserve(e.target);fbq('trackCustom','LihatBagian',{bagian:e.target.id,halaman:ATUR.halaman})}})},{rootMargin:'0px 0px -45% 0px'});
+    document.querySelectorAll('section[id]').forEach(function(x){mata.observe(x)});
+  }
 
   /* Tombol bawah muncul setelah tombol utama terlewat */
   if('IntersectionObserver' in window) new IntersectionObserver(function(e){document.querySelector('.lengket').classList.toggle('sembunyi',e[0].isIntersecting)}).observe(document.querySelector('[data-wa=hero]'));
