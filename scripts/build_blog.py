@@ -38,6 +38,19 @@ GTAG='''<!-- Google Ads: tag + konversi klik WhatsApp -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18462923846"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18462923846');
 document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href*="wa.me"],a[href*="api.whatsapp.com"]');if(a){gtag('event','conversion',{'send_to':'AW-18462923846/_MstCM7UhL8dEMa45-NE'});}},true);</script>
+<!-- Meta Pixel Exres: PageView + Contact saat klik WhatsApp -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2176095889946793');fbq('track','PageView');
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href*="wa.me"],a[href*="api.whatsapp.com"]');if(a){fbq('track','Contact',{content_name:'WEB'});}},true);</script>
+<!-- Konektor Tracking Code -->
+<script>
+!function(w,d,t,u,k,a,m){w['KonektorObject']=k;w[k]=w[k]||function(){
+(w[k].q=w[k].q||[]).push(arguments)},w[k].l=1*new Date();a=d.createElement(t),
+m=d.getElementsByTagName(t)[0];a.async=1;a.src=u;m.parentNode.insertBefore(a,m)
+}(window,document,'script','https://cdn.konektor.id/tracker.min.js','konektor');
+konektor('init', 'WS-0O56AH');
+konektor('track', 'PageView');
+</script>
+<!-- End Konektor Tracking Code -->
 '''
 
 def abs_img(img):
